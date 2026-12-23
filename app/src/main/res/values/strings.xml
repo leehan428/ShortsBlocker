@@ -1,0 +1,4 @@
+<resources>
+<string name="app_name">Shorts Blocker</string>
+<string name="service_description">유튜브 화면에서 쇼츠 표시 요소를 찾아 가립니다.</string>
+</resources>
